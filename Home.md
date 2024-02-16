@@ -1,0 +1,23 @@
+Welcome to the FlightRecorder wiki!
+
+Usage scenario : 
+
+1) The pilot starts his flight simulator
+-> he selects a plane and fills the payload and fuel, and a start airport in the flight simulator.
+2) Then he starts the ACARS which automatically connects to the simulator.
+-> The ACARS fetchs the list of plane immatriculations from a Google spreasheet.
+3) The  pilot select a plane from the list.
+-> The acars verifies that the location in the simulator matches the plane location in the Google Sheet.
+-> The acars verifies that there is enough freight to be taken in the start airport.
+-> If the pre-flight checks are OK, the ACARS indicates that the flight can be done (Green indicator).
+4) If the flight is not valid, the pilot can change the location in the flight simulator, or the choosen plane in the ACARS.
+5) The pilot can switch to the flight simulator, and proceed the flight. The flight recorder automatically detects the engine start and stop.
+6)When the flight is done (after shutdown of all the engine), the pilot can switch back to the ACARS
+7) The pilot can save his flight which is then sent to the Google spreadsheet.
+
+
+
+
+
+
+
