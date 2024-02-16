@@ -1,5 +1,7 @@
 Welcome to the FlightRecorder wiki!
 
+***
+
 Usage scenario : 
 
 1. The pilot starts his flight simulator
@@ -20,18 +22,13 @@ Usage scenario :
 
 6. When the flight is done (after shutdown of all the engine), the pilot can switch back to the ACARS
 * -> The flight recorder computes a "flight note" by looking a some criterias:
-> Crashed ! 
-> Overspeed warning
-> Stall warning
-> Speed when descending landing gears
-> Speed when putting flaps
-> ...
+* Crashed ! 
+* Overspeed warning
+* Stall warning
+* Speed when descending landing gears
+* Speed when putting flaps
+...
 
 7. The pilot can save his flight which is then sent to the Google spreadsheet.
 
-
-
-
-
-
-
+***
