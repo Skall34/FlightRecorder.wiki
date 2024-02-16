@@ -5,7 +5,7 @@ Usage scenario :
 1. The pilot starts his flight simulator
 * -> he selects a plane and fills the payload and fuel, and a start airport in the flight simulator. Once the plane loaded in located in the airport, the pilot will now check the flight recorder.
 
-2.) He starts the ACARS Flight recorder which automatically connects to the simulator.
+2. He starts the ACARS Flight recorder which automatically connects to the simulator.
 * -> The ACARS fetchs the list of plane immatriculationsand locations from a Google spreasheet.
 
 3. The  pilot select a plane from the list.
