@@ -9,7 +9,7 @@ All pilots page:
 `?page=pilots`
 
 Single pilot page:
-`?page=pilot&id=<callsign>
+`?page=pilot&id=<callsign>`
 
 All flights page:
 `?page=flights`
