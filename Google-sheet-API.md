@@ -38,7 +38,7 @@ Get data about fleet & planes:
 Get freight available on an airport:
 `?type=json&query=freight&airport=<ICAO>
 
-Save a flight:
+Save a flight: post query
 `?type=json&query=save&cs=<callsign>&plane=<immat>&sicao=<start ICAO>&sfuel=&<start fuel>&stime=<start time>&eicao=<end icao>&efuel=<end fuel>&etime=<end time>&cargo=<cargo>&mission=<mission>&note=<note>&comment=<comment>`
 
 
